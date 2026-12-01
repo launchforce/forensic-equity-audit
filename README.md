@@ -92,6 +92,7 @@ curl -sS https://filings.launchforce.com/healthz
 curl -sS https://filings.launchforce.com/v1/index     # covered tickers + accessions
 curl -sS https://filings.launchforce.com/v1/keys      # signing key
 curl -sS https://filings.launchforce.com/.well-known/x402
+curl -sS https://filings.launchforce.com/llms.txt     # machine-readable catalog
 ```
 
 An unpaid probe of a covered ticker returns `402` with the payment challenge. An
