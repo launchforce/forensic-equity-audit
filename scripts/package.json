@@ -1,0 +1,9 @@
+{
+  "name": "forensic-equity-audit-scripts",
+  "private": true,
+  "type": "module",
+  "description": "x402 payment client for the Forensic SEC & Governance API",
+  "dependencies": {
+    "viem": "^2.21.0"
+  }
+}
