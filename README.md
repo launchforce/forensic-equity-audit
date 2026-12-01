@@ -1,5 +1,7 @@
 # Forensic equity audit — a free agent skill for SEC filings
 
+[![ci](https://github.com/launchforce/forensic-equity-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/launchforce/forensic-equity-audit/actions/workflows/ci.yml)
+
 A Claude Code / OpenCode / Goose skill that turns a ticker into an evidence-backed
 forensic screen of a US public company, using five deterministic SEC-derived
 artifacts bought one call at a time over [x402](https://x402.org) in USDC on Base.
@@ -60,6 +62,13 @@ node pay-fetch.mjs \
 it. The private key never leaves the process.
 
 The full five-call audit is in `SKILL.md`; start with the $0.05 quality screen.
+
+## Worked example
+
+[MSFT FY2026 10-K](examples/MSFT-2026-10K.md) — a full five-artifact audit with
+the raw signed JSON checked in under `examples/artifacts/MSFT/`, so you can run
+the verifier on it without buying anything. Every number in the report comes from
+one of those files.
 
 ## Verify what you bought
 
